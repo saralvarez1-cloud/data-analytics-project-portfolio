@@ -1,9 +1,9 @@
 product,category,transactions,units_sold,sales_usd
-Canvas Tote,Accessories,32,93,845.48
-Desk Organizer,Office,21,65,905.25
-Laptop Sleeve,Accessories,30,86,1831.50
-Notebook,Stationery,24,72,238.00
-Pen Set,Stationery,16,59,235.22
-Planner,Stationery,20,62,476.40
-Sticky Notes,Stationery,18,51,129.23
-Water Bottle,Accessories,19,55,608.40
+"Desk Organizer",Office,17,49,716.25
+"Sticky Notes",Stationery,26,79,204.88
+"Planner",Stationery,20,53,404.80
+"Water Bottle",Accessories,28,78,887.40
+"Pen Set",Stationery,22,61,241.38
+"Laptop Sleeve",Accessories,24,70,1497.10
+"Canvas Tote",Accessories,17,47,438.43
+"Notebook",Stationery,26,71,233.44
