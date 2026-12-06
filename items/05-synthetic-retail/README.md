@@ -5,9 +5,9 @@ This item is an original simulated dataset created for this portfolio. It contai
 
 ## Summary
 - Synthetic transactions: 180
-- Units sold: 543
-- Simulated sales total: $5,269.48
-- Average transaction value: $29.27
+- Units sold: 508
+- Simulated sales total: $4,623.68
+- Average transaction value: $25.69
 - Products: 8
 - Sales channels: 3
 
@@ -21,5 +21,6 @@ This item is an original simulated dataset created for this portfolio. It contai
 - **Limitations:** All values are fictional and must not be described as actual business performance.
 
 ## Files
-- synthetic_retail_summary.csv
-- synthetic_retail_by_product.csv
+- synthetic_retail_transactions.csv — 180 fictional transaction rows
+- synthetic_retail_summary.csv — overall descriptive measures
+- synthetic_retail_by_product.csv — transaction, unit, and sales totals by product
