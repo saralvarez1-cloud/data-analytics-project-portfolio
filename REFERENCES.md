@@ -1,14 +1,15 @@
 # References and source notes
 
-Cortez, P., Cerdeira, A., Almeida, F., Matos, T., & Reis, J. (2009). *Wine Quality* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C56S3T
+GitHub. (n.d.). *About repositories*. GitHub Docs. https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories
 
-Fisher, R. A. (1936). *Iris* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C56C76
-
-GitHub. (n.d.). *Creating a repository for your project on GitHub*. https://docs.github.com/en/get-started/start-your-journey/creating-a-repository-for-your-project-on-github
+GitHub. (n.d.). *Creating a repository for your project on GitHub*. GitHub Docs. https://docs.github.com/en/get-started/start-your-journey/creating-a-repository-for-your-project-on-github
 
 Library of Congress. (n.d.). *Digital preservation at the Library of Congress*. https://www.loc.gov/preservation/digital/
 
-Quinlan, R. (1993). *Auto MPG* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5859H
+Library of Congress. (n.d.). *Sustainability of digital formats: Planning for Library of Congress collections*. https://www.loc.gov/preservation/digital/formats/
 
-## Important source note
-The AI survey, Spotify, NBA salary, and Auto.csv files were supplied for portfolio preparation without source citations or license statements. This repository therefore includes aggregate profiles only and does not redistribute those original row-level files. The Auto MPG UCI citation is included as a related public reference, but the supplied Auto.csv has not been verified as an exact copy.
+National Digital Stewardship Alliance. (2026). *Levels of digital preservation* (Version 2.1). https://www.ndsa.org/publications/levels-of-digital-preservation/
+
+## Dataset provenance note
+
+The AI survey, Spotify, NBA salary, and automobile files were supplied for portfolio preparation without original source citations or license statements. The repository therefore contains aggregate summaries only and does not redistribute those original row-level files. The automobile file has not been verified as an exact copy of the UCI Auto MPG dataset. The synthetic retail example was generated for this portfolio and is not based on real transactions.
